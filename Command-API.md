@@ -4,4 +4,4 @@ No HyperSpigot há uma nova forma mais eficiente de criar comandos, ela é prati
 Para criar comandos utilizando a API do HyperSpigot veja a própria wiki da original [clicando aqui](https://github.com/ashtton/spigot-command-api/blob/master/README.md).
 
 ## Como registrar
-A única diferença da API no HyperSpigot é que você não registra os comandos pelo CommandHandler (inclusive ele deve ser deletada em breve), mas sim pela própria classe Bukkit.
+A única diferença da API no HyperSpigot é que você não registra os comandos pelo CommandHandler (inclusive ele deve ser deletado em breve), mas sim pela própria classe Bukkit.
