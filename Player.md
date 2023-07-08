@@ -1,4 +1,4 @@
-A classe Player do Spigot sofreu grandes mudanças, trazendo novas funções que antes na API 1.8 eram necessárias NMS.
+A classe Player do Spigot sofreu grandes mudanças, trazendo novas funções que antes na API 1.8 era necessário NMS.
 ## Player#getPing()
 Recupera o ping do jogador.
 ## Player#sendActionBar(String: message)
